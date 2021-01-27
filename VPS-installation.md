@@ -14,3 +14,4 @@
 - **NOTE:** if you do not plan on using the Vehicle Spawner you can delete that folder as well
 - Now you just add `ensure PLOKS_CARS` to your server.cfg
 > - ![server.cfg](https://ndl.wtf/VUsy.gif)
+# Congratulation, you can now join your server and use the cars! 
