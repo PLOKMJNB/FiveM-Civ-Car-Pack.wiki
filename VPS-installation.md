@@ -9,9 +9,12 @@
 > - ![bash clone](https://beta.iodine.gg/d1f95.gif)
 - Now wait for the download to complete, this may take a while as the pack is very big.
 ## After Download
-- To save space you can delete the following files/directory's
+- Export PLOK_CARS directory to `resources` folder
+
+**NOTE:** Move the `VehicleSpawner` folder if you plan to use it as well
 > - ![delete](https://beta.iodine.gg/7jf62.gif)
-- **NOTE:** if you do not plan on using the Vehicle Spawner you can delete that folder as well
 - Now you just add `ensure PLOKS_CARS` to your server.cfg
+
+**NOTE:** Add `VehicleSpawner` folder to `resources` folder if you plan to use it as well
 > - ![server.cfg](https://beta.iodine.gg/jb6bd.gif)
 # Congratulation, you can now join your server and use the cars! 
