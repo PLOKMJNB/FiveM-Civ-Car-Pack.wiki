@@ -1,7 +1,7 @@
 ### **_If this is for a home server, follow this guide on your computer. If this is for a dedicated server like a VPS or bare metal server follow these instructions via your remote software on that machine (i.e. RDP, VNC etc.)_**
 ## Downloading
 - Download and install [git](https://git-scm.com/)
-> - ![git gif](https://i.imgur.com/RgoGyOv.gif)
+> - <img loading="lazy" width="900px" src="https://github.com/PLOKMJNB/FiveM-Civ-Car-Pack/blob/master/.github/wiki/git.gif" alt="git gif" />
 - Once done, go to your resources folder and right click then select git bash
 > - ![bash gif](https://beta.iodine.gg/a13ah.gif)
 - type the following `git clone https://github.com/PLOKMJNB/FiveM-Civ-Car-Pack`
