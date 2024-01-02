@@ -4,7 +4,7 @@ You will find simple tutorials here for either installing the pack or updating/u
 
 ***
 
-[For installation on Windows (Dedicated Server or Home Server) Click Me!](https://github.com/PLOKMJNB/FiveM-Civ-Car-Pack/wiki/VPS-installation)
+[For installation on Windows (Dedicated Server or Home Server) Click Me!](https://github.com/PLOKMJNB/FiveM-Civ-Car-Pack/wiki/Windows-installation)
 
 [For installation on a Game server platform like Zap, etc. Click Me!](https://github.com/PLOKMJNB/FiveM-Civ-Car-Pack/wiki/Gameserver-Installation)
 
