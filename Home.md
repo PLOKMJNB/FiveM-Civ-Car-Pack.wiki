@@ -1,11 +1,12 @@
 ### Welcome to the Wiki
-You will find simple tutorials here
+
+You will find simple tutorials here for either installing the pack or updating/using it.
 
 ***
 
-[To install on a VPS click here](https://github.com/PLOKMJNB/FiveM-Civ-Car-Pack/wiki/VPS-installation)
+[For installation on Windows (Dedicated Server or Home Server) Click Me!](https://github.com/PLOKMJNB/FiveM-Civ-Car-Pack/wiki/VPS-installation)
 
-[To install on a Gameserver](https://github.com/PLOKMJNB/FiveM-Civ-Car-Pack/wiki/Gameserver-Installation)
+[For installation on a Game server platform like Zap, etc. Click Me!](https://github.com/PLOKMJNB/FiveM-Civ-Car-Pack/wiki/Gameserver-Installation)
 
 ***
 
